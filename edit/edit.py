@@ -47,7 +47,7 @@ FILES = {
 #  D = still neutro escuro (fundo cinza): mais luz e um toque quente
 #  L = lifestyle com modelo (já claros): contraste, realces levemente quentes, vermelho fiel
 GRADE = {
-    'S': "eq=gamma=1.30:contrast=1.12:saturation=1.03,"
+    'S': "eq=gamma=1.36:contrast=1.12:saturation=1.03,"
          "colorbalance=bs=0.03:bm=0.04:rh=0.01,"
          "curves=master='0/0 0.1/0.085 0.5/0.53 0.9/0.92 1/0.98'",
     'D': "eq=gamma=1.22:contrast=1.12:saturation=1.04,"
@@ -62,33 +62,34 @@ FINISH = "vignette=angle=PI/6,unsharp=5:5:0.45:5:5:0,noise=alls=2:allf=t"
 # (clip, entrada no arquivo, compassos, velocidade, grupo, zoom ini, zoom fim, transição de entrada (s), dx, dy)
 # Zoom relativo ao quadro inteiro (1.0 = sem recorte). Transição 0 = corte seco no beat.
 SHOTS = [
-    # Abertura (título) — sandália dourada de salto escultural, bokeh natalino
+    # 0–4  ABERTURA (escuro, título) — sandália metalizada de salto escultural
     ('2653', 0.30, 3, 1.00, 'S', 1.06, 1.16, 0.0, 0, 0),
     ('2654', 0.60, 1, 0.90, 'S', 1.06, 1.11, 0.4, 0, 0),    # logo na palmilha
-    # Build — lifestyle
-    ('2760', 5.60, 2, 1.00, 'L', 1.05, 1.10, 0.4, 0, 0),    # pega a sacola, sandália dourada
-    ('2744', 0.00, 1, 0.80, 'L', 1.08, 1.14, 0.0, 0, 0),    # pedras (jade / olho-de-tigre)
-    ('5833', 0.30, 1, 1.00, 'L', 1.05, 1.09, 0.0, 0, 0),    # mesma sandália, perfil c/ salto dourado
-    # A — entra a bateria
-    ('2668', 2.40, 1, 1.00, 'S', 1.05, 1.10, 0.0, 0, 0),
-    ('1F56', 4.10, 1, 1.00, 'L', 1.05, 1.09, 0.0, 0, 0),    # tamanco medalha, passo à frente
-    ('2658', 2.20, 2, 0.90, 'S', 1.06, 1.14, 0.0, 0, 0),    # revelação da medalha
-    ('D18B', 1.20, 1, 1.00, 'L', 1.05, 1.09, 0.0, 0, 0),    # tira de pérolas, calçada
-    ('2672', 1.80, 1, 0.90, 'S', 1.05, 1.10, 0.0, 0, 0),    # pérolas, still
+    # 4–8  MODELO — sandália com pedras (jade / olho-de-tigre), em câmera lenta
+    ('5833', 0.20, 2, 0.75, 'L', 1.05, 1.12, 0.4, 0, 0),    # perfil, salto dourado
+    ('2744', 0.00, 1, 0.80, 'L', 1.08, 1.14, 0.0, 0, 0),    # pedras, frontal
+    ('5833', 19.40, 1, 1.00, 'L', 1.05, 1.10, 0.0, 0, 0),   # passo, salto
+    # 8–12 DETALHES (escuro)
+    ('2658', 2.20, 2, 0.90, 'S', 1.08, 1.16, 0.4, 0, 0),    # medalha do tamanco
+    ('2672', 1.80, 1, 0.90, 'S', 1.05, 1.10, 0.0, 0, 0),    # pérolas
+    ('2663', 0.05, 1, 0.85, 'S', 1.06, 1.12, 0.0, 0, 0),    # peça prateada
+    # 12–18 MODELO — os mesmos modelos calçados
+    ('1F56', 4.10, 1, 1.00, 'L', 1.05, 1.09, 0.4, 0, 0),    # tamanco medalha
+    ('D18B', 1.20, 1, 1.00, 'L', 1.05, 1.09, 0.0, 0, 0),    # pérolas
+    ('BBF3', 9.00, 1, 1.00, 'L', 1.05, 1.10, 0.0, 0, 0),    # peça prateada
     ('E8C9', 4.60, 1, 1.00, 'L', 1.05, 1.10, 0.0, 0, 0),    # scarpin caramelo, pedras bordô
     ('E8C9', 8.00, 1, 1.00, 'L', 1.05, 1.09, 0.0, 0, 0),    # scarpin, perfil
-    # B — clímax
-    ('BBF3', 9.00, 1, 1.00, 'L', 1.05, 1.10, 0.0, 0, 0),    # caramelo c/ peça prateada
-    ('2663', 0.05, 1, 0.85, 'S', 1.06, 1.12, 0.0, 0, 0),    # peça prateada, close
-    ('BBF3', 5.00, 1, 1.00, 'D', 1.05, 1.10, 0.0, 0, 0),    # marrom c/ salto dourado escultural
-    ('BBF3', 14.30, 1, 1.00, 'L', 1.05, 1.09, 0.0, 0, 0),   # salto bloco nude c/ concha dourada
-    ('2659', 0.20, 1, 1.00, 'S', 1.05, 1.10, 0.0, 0, 0),    # mules nude salto dourado
+    ('BBF3', 14.30, 1, 1.00, 'L', 1.05, 1.09, 0.0, 0, 0),   # salto bloco c/ concha dourada
+    # 18–24 VITRINE (escuro)
+    ('2675', 3.40, 1, 1.00, 'S', 1.05, 1.10, 0.4, 0, 0),    # slingback caramelo
+    ('BBF3', 5.00, 1, 1.00, 'D', 1.05, 1.10, 0.0, 0, 0),    # marrom c/ salto dourado
+    ('2659', 0.20, 1, 1.00, 'S', 1.05, 1.10, 0.0, 0, 0),    # mules nude
     ('2669', 2.60, 1, 1.00, 'S', 1.05, 1.10, 0.0, 0, 0),    # peep toe botão dourado
-    ('2675', 3.40, 1, 1.00, 'S', 1.05, 1.10, 0.0, 0, 0),    # slingback caramelo, árvore
-    ('2656', 1.70, 1, 1.00, 'S', 1.05, 1.10, 0.0, 0, 0),    # pérolas, revela o salto
-    # Respiro — sacolas Aqualôri
-    ('2760', 8.10, 2, 1.00, 'L', 1.05, 1.08, 0.4, 0, 0),
-    # Assinatura
+    ('2656', 1.70, 1, 1.00, 'S', 1.05, 1.10, 0.0, 0, 0),    # pérolas, salto
+    ('2668', 2.40, 1, 1.00, 'S', 1.05, 1.10, 0.0, 0, 0),    # pedras + árvore
+    # 24–26 RESPIRO
+    ('2674', 0.30, 2, 0.90, 'S', 1.06, 1.12, 0.4, 0, 0),
+    # 26–29,6 ASSINATURA
     ('2651', 0.00, 3.6, 0.92, 'S', 1.06, 1.14, 0.6, 0, 0),
 ]
 

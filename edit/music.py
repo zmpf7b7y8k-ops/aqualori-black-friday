@@ -314,14 +314,15 @@ def build_sfx():
     ir = reverb_ir(2.2)
     place(sfx, shimmer(), 0.30, 0.55, 0.0)             # entrada do título
     place(sfx, bell(hz('D6'), 3.0), 0.30, 0.10, 0.2)
-    place(sfx, whoosh(0.6, 0.5), 2.55, 0.35, -0.3)     # saída do título -> logo
-    place(sfx, shimmer(), 3.05, 0.25, 0.3)              # logo na palmilha
-    place(sfx, whoosh(0.7, 0.55), 3.62, 0.45, 0.3)     # escuro -> claro (lifestyle)
-    place(sfx, whoosh(0.5, 0.6), 7.72, 0.30, -0.2)     # entrada do beat
-    place(sfx, shimmer(), 10.55, 0.22, -0.2)            # medalha (tamanco)
-    place(sfx, whoosh(0.5, 0.6), 15.72, 0.30, 0.2)     # entrada do clímax
-    place(sfx, shimmer(), 17.05, 0.18, 0.25)            # pedra prateada
-    place(sfx, whoosh(0.8, 0.6), 25.5, 0.40, 0.0)      # para a assinatura
+    place(sfx, whoosh(0.6, 0.5), 2.55, 0.30, -0.3)     # título -> logo
+    place(sfx, shimmer(), 3.05, 0.22, 0.3)              # logo na palmilha
+    place(sfx, whoosh(0.7, 0.55), 3.62, 0.40, 0.3)     # escuro -> modelo
+    place(sfx, whoosh(0.6, 0.6), 7.66, 0.32, -0.2)     # modelo -> detalhes
+    place(sfx, shimmer(), 8.55, 0.24, -0.2)             # medalha
+    place(sfx, shimmer(), 11.10, 0.16, 0.25)            # peça prateada
+    place(sfx, whoosh(0.6, 0.6), 11.66, 0.30, 0.2)     # detalhes -> modelo
+    place(sfx, whoosh(0.6, 0.6), 17.66, 0.30, -0.2)    # modelo -> vitrine
+    place(sfx, whoosh(0.8, 0.6), 25.5, 0.36, 0.0)      # para a assinatura
     place(sfx, shimmer(), 26.35, 0.50, 0.0)             # assinatura
     return reverb(sfx, ir, 0.35)
 
